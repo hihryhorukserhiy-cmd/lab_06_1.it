@@ -1,0 +1,3 @@
+﻿  lab_06_1.it.cpp
+C:\Users\hihry\OneDrive\Desktop\фізмат\АП\Student\PR6\lab_06_1.it\lab_06_1.it\lab_06_1.it.cpp(15,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  lab_06_1.it.vcxproj -> C:\Users\hihry\OneDrive\Desktop\фізмат\АП\Student\PR6\lab_06_1.it\x64\Debug\lab_06_1.it.exe
